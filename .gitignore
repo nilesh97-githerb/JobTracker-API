@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local application databases and configuration
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
